@@ -1,16 +1,23 @@
 package com.arcanepowers;
 
-import net.minecraftforge.fml.common.Mod;
+import com.arcanepowers.registry.ModItems;
 
-@Mod("arcane_powers")
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+
+@Mod(ArcanePowers.MOD_ID)
 public class ArcanePowers {
 
     public static final String MOD_ID = "arcane_powers";
 
     public ArcanePowers() {
-        System.out.println("================================");
-        System.out.println("       ARCANE POWERS");
-        System.out.println("       MOD LOADED!");
-        System.out.println("================================");
+
+        ModItems.ITEMS.register(
+            FMLJavaModLoadingContext
+                .get()
+                .getModEventBus()
+        );
+
+        System.out.println("ARCANE POWERS LOADED!");
     }
 }
