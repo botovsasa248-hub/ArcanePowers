@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="bot.arcane_powers"
+version="1.0"
+displayName="ArcanePowers"
+authors="BotovSasa"
+description='''
+ArcanePowers is a magic mod for Minecraft.
+Discover spells, awaken magical abilities
+and master the power of arcane magic!
+'''
+
+[[dependencies.bot.arcane_powers]]
+modId="forge"
+mandatory=true
+versionRange="[36.2.39,37)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.bot.arcane_powers]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.16.5,1.17)"
+ordering="NONE"
+side="BOTH"
