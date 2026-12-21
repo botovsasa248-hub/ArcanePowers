@@ -1,10 +1,12 @@
+
 buildscript {
     repositories {
         maven { url = 'https://maven.minecraftforge.net/' }
         mavenCentral()
+        gradlePluginPortal()
     }
     dependencies {
-        classpath 'net.minecraftforge.gradle:ForgeGradle:4.1.+'
+        classpath 'net.minecraftforge.gradle:ForgeGradle:4.1.16'
     }
 }
 
@@ -14,16 +16,14 @@ version = '1.0'
 group = 'com.arcanepowers'
 archivesBaseName = 'ArcanePowers'
 
-sourceCompatibility = targetCompatibility = compileJava.sourceCompatibility = compileJava.targetCompatibility = '1.8'
+java.toolchain.languageVersion = JavaLanguageVersion.of(8)
 
 minecraft {
     mappings channel: 'snapshot', version: '20210309-1.16.5'
 }
 
 repositories {
-    maven {
-        url = 'https://maven.minecraftforge.net/'
-    }
+    maven { url = 'https://maven.minecraftforge.net/' }
     mavenCentral()
 }
 
