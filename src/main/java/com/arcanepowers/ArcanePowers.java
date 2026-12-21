@@ -2,10 +2,10 @@ package com.arcanepowers;
 
 import net.minecraftforge.fml.common.Mod;
 
-@Mod("bot.arcane_powers")
+@Mod("arcane_powers")
 public class ArcanePowers {
 
-    public static final String MOD_ID = "bot.arcane_powers";
+    public static final String MOD_ID = "arcane_powers";
 
     public ArcanePowers() {
         System.out.println("================================");
