@@ -1,3 +1,4 @@
+
 buildscript {
     repositories {
         maven { url = 'https://maven.minecraftforge.net/' }
@@ -17,15 +18,11 @@ archivesBaseName = 'ArcanePowers'
 sourceCompatibility = targetCompatibility = '1.8'
 
 minecraft {
-    mappings channel: 'snapshot', version: '20210309-1.16.5'
+    mappings channel: 'official', version: '1.16.5'
 }
 
 repositories {
     mavenCentral()
-}
-
-dependencies {
-    minecraft 'net.minecraftforge:forge:1.16.5-36.2.39'
 }
 
 dependencies {
