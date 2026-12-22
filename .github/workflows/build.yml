@@ -19,10 +19,11 @@ jobs:
           distribution: temurin
           java-version: '8'
 
-      - name: Set up Gradle
+            - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '6.8.1'
+          cache-disabled: true
 
       - name: Build mod
         run: gradle build
